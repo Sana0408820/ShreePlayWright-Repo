@@ -1,0 +1,15 @@
+let firstName="Jayashree";
+console.log(firstName);
+console.log("Type of the variable is:"+typeof(firstName));
+let companyName="Optimum Solutions Pvt Ltd";
+console.log(companyName);
+console.log("Type of variable is:"+typeof(companyName));
+let mobileNumber=+6593850364;
+console.log(mobileNumber);
+console.log("type of vaiable is:"+typeof(mobileNumber));
+let isAutomation=true;
+console.log(isAutomation);
+console.log("Type of variable is:"+typeof(isAutomation));
+let hasPlaywright;
+console.log(hasPlaywright);
+console.log("Type of variable is:"+typeof(hasPlaywright));
